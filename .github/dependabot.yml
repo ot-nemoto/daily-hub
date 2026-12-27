@@ -16,6 +16,10 @@ updates:
       # Next.js がネイティブ版に対応するまでメジャー更新を保留する。
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # Prisma 8 は prisma generate（クライアント生成）を廃止しており、@prisma/client 7 と組み合わせられない。
+      # Prisma 8 への移行を行うまでメジャー更新を保留する。
+      - dependency-name: "prisma"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: devcontainers
     directory: /
